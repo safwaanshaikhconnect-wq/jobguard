@@ -6,3 +6,11 @@ coverage/
 *.log
 .env*
 !.env.example
+
+_incoming/
+fake_job_postings*.csv
+jobguard_context.txt
+bundle_context.py
+make_sample.py
+Untitled-1.py
+.env
